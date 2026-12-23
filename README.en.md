@@ -38,6 +38,6 @@ python3 -m unittest discover -s tests -v
 
 ## Links
 
-- Register & API Keys: [thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
-- Docs: [thinkapi.ai/en/docs](https://thinkapi.ai/en/docs)
-- 24h Service Status: [thinkapi.ai/en/status](https://thinkapi.ai/en/status)
+- Public Models & Pricing: [thinkapi.ai/en/pricing](https://thinkapi.ai/en/pricing) · Register: [thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
+- Docs & Troubleshooting: [API Docs](https://thinkapi.ai/en/docs) · [Client Guides](https://thinkapi.ai/en/guides) · [Claude Code 401/403/404/429 Checklist](https://thinkapi.ai/en/guides/claude-code-429-401-troubleshooting)
+- Status, Partners & GEO: [24h Status](https://thinkapi.ai/en/status) · [Partners](https://thinkapi.ai/en/partners) · [`llms.txt`](https://thinkapi.ai/llms.txt)

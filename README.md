@@ -83,7 +83,7 @@ python3 -m unittest discover -s tests -v
 
 ## 相关资源
 
-- **注册与获取密钥**：[thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
-- **接口端点与故障排查文档**：[Endpoints](https://thinkapi.ai/zh/docs/endpoints) · [Troubleshooting](https://thinkapi.ai/zh/docs/troubleshooting)
-- **24 小时实时服务状态**：[thinkapi.ai/zh/status](https://thinkapi.ai/zh/status)
+- **公开模型目录与价格（免登录）**：[thinkapi.ai/zh/pricing](https://thinkapi.ai/zh/pricing) · [注册与获取密钥](https://thinkapi.ai/auth/register)
+- **接口、客户端与排障文档**：[Endpoints](https://thinkapi.ai/zh/docs/endpoints) · [客户端接入指南](https://thinkapi.ai/zh/guides) · [Claude Code 401/403/404/429 排障](https://thinkapi.ai/zh/guides/claude-code-429-401-troubleshooting) · [Troubleshooting](https://thinkapi.ai/zh/docs/troubleshooting)
+- **实时状态与 AI 机读索引**：[24h 服务状态](https://thinkapi.ai/zh/status) · [邀请返利与合作计划](https://thinkapi.ai/zh/partners) · [`llms.txt`](https://thinkapi.ai/llms.txt)
 - **社区与支持**：邮箱 `support@thinkapi.ai` · QQ 群 `1121735697` · 微信 `_OnlyAppleCanDo`

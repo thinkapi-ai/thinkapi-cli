@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thinkapi-cli"
+version = "0.1.0"
+description = "Zero-dependency CLI tool for checking ThinkAPI & AI API gateway balance, models, latency, and multi-protocol connectivity."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "ThinkAPI", email = "support@thinkapi.ai"}]
+keywords = ["thinkapi", "ai-api", "api-gateway", "openai", "anthropic", "claude", "gemini", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://thinkapi.ai/"
+Documentation = "https://thinkapi.ai/zh/docs"
+Status = "https://thinkapi.ai/zh/status"
+Repository = "https://github.com/thinkapi-ai/thinkapi-cli"
+
+[project.scripts]
+thinkapi = "thinkapi_cli.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["thinkapi_cli*"]
